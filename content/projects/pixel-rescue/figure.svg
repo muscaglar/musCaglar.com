@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="sketch" viewBox="0 0 240 180" role="img" aria-label="A TV panel with its right edge enlarged into a grid of pixels; the outermost column of pixels is marked.">
+  <!-- panel, 16:9, and stand -->
+  <rect class="sk-ink" x="12" y="44" width="144" height="81"/>
+  <path class="sk-ink" d="M76 125L70 138M92 125L98 138M60 138H108"/>
+  <!-- region enlarged -->
+  <rect class="sk-dash" x="146" y="52" width="10" height="14"/>
+  <path class="sk-dash" d="M156 52L180 36M156 66L180 90"/>
+  <!-- enlarged pixels: 4 by 6 -->
+  <rect class="sk-ink" x="180" y="36" width="36" height="54"/>
+  <path class="sk-line" d="M189 36V90M198 36V90M180 45H207M180 54H207M180 63H207M180 72H207M180 81H207"/>
+  <!-- the outermost column -->
+  <rect class="sk-accent" x="207" y="36" width="9" height="54"/>
+  <path class="sk-accent" d="M207 45H216M207 54H216M207 63H216M207 72H216M207 81H216"/>
+  <!-- labels -->
+  <path class="sk-line" d="M211.5 90V100"/>
+  <text x="232" y="110" text-anchor="end">edge column</text>
+  <text x="84" y="154" text-anchor="middle">panel</text>
+  <text x="198" y="28" text-anchor="middle">pixels</text>
+</svg>
