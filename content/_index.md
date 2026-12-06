@@ -10,7 +10,7 @@ intro: |-
 # The short "what I do" list on the home page. Add, remove or reword lines freely.
 skills:
   - name: Software
-    text: "Python, Swift, C++. From a first prototype to something people use."
+    text: "Python, Swift, C++."
   - name: Data and models
     text: "Signal processing, statistics, machine learning."
   - name: Hardware

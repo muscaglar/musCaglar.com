@@ -17,15 +17,13 @@ aliases:
   - /posts_tem_recon.html
 ---
 
-Since the majority of my work involves 2D materials, studying the surface morphology and defects within the materials is important. I use Raman spectroscopy to infer some of the properties within the material, such as how many layers I am working with or how many holes or defects the material has, but imaging the surface morphology and defects within the material can be far more useful and convincing.
+Most of my research was on 2D materials, so I needed to study their surface morphology and defects. Raman spectroscopy let me infer some of their properties, such as the number of layers or how many holes or defects there are, but imaging the surface and the defects can be far more useful and convincing.
 
-The highest resolution we can obtain using an optical microscope is around 200 nm; using electrons instead of photons can greatly improve this resolution. With the scanning electron microscopes (SEM) that we have in Cambridge, we can bring this limit closer to 20 nm. An SEM will use, mostly, surface-scattered electrons for detection, but by using electrons that penetrate through the sample, the resolution can be improved further. Transmission electron microscopy (TEM) does just that, and approaches resolutions close to 0.5 nm. This resolution is predominantly hampered by aberrations within the microscope lenses. If these aberrations are corrected for, the theoretical information limit from TEM approaches 42 pm (0.04 nm).
+The highest resolution of an optical microscope is about 200 nm. Using electrons instead of photons can improve on that greatly: the scanning electron microscopes (SEM) we had in Cambridge brought it closer to 20 nm. An SEM detects mostly surface-scattered electrons; transmission electron microscopy (TEM) uses electrons that pass through the sample instead, and gets close to 0.5 nm. That resolution is held back mainly by aberrations in the lenses. With those corrected for, the theoretical information limit of TEM approaches 42 pm (0.04 nm).
 
-With knowledge of the microscope imaging conditions and the aberration factors, the contrast transfer function (CTF) can be found. This function describes the degrading factors imposed on the final image seen. By applying the inverse of this function to the image, we can get back the 'true', aberration-corrected image. Therefore, the more accurate the CTF, the better the resolution of the image which can be reconstructed.
+The contrast transfer function (CTF) describes what degrades the final image. It can be found from the microscope's imaging conditions and the aberration factors. Applying its inverse to the image gets back the 'true', aberration-corrected image, so the more accurate the CTF, the better the resolution of the reconstruction. The CTF is found iteratively and needs a focal series of images, since the function is sensitive to phase.
 
 ![A stack of TEM images taken above, in and below focus is combined through the inverse contrast transfer function into a single reconstructed image.](focal-series.png "A focal series — images taken above, in and below focus — is combined through the inverse CTF.")
-
-The CTF is obtained iteratively and requires a focal series of images, since the function is sensitive to phase.
 
 ![Reconstructed TEM images of an atomic lattice with holes outlined in red; the two outlined holes measure about 9 and 8 square nanometres.](reconstructed.png "Exit wave reconstructed images.")
 

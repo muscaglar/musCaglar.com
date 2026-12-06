@@ -19,12 +19,10 @@ develop:
   - "The oregano ice cream: a recipe of its own."
   - "Which miso."
   - "The order on the plate."
-  - "Quantities, times and temperatures: all of them."
+  - "All the quantities, times and temperatures."
 figure: figure.svg
 figure_caption: "The toast in section, with what goes on it drawn apart, from the bottom up. The order follows the name of the dish and is still to be tested."
 ---
-
-Brioche toast with miso, brown butter and honey. It comes with oregano ice cream and a drizzle of olive oil. It is a breakfast.
 
 ## Method
 

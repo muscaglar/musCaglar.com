@@ -1,7 +1,7 @@
 ---
 title: "Pilavuna croissants"
 date: 2026-09-27
-summary: "A croissant that takes after pilavuna, the Cypriot cheese pastry: stuffed, as a variant of the almond croissant."
+summary: "A stuffed croissant that takes after pilavuna, the Cypriot cheese pastry: a variant of the almond croissant."
 course: breakfast
 status: concept
 tags: [Croissant, Pilavuna, Pastry]
@@ -18,8 +18,6 @@ develop:
 figure: figure.svg
 figure_caption: "A croissant from the front, split along its length, with the filling between the halves. How it is stuffed is still to be decided; this is one way."
 ---
-
-Croissants that take after pilavuna (a Cypriot cheese pastry). As in, stuffed: a variant of the almond croissant.
 
 ## Method
 

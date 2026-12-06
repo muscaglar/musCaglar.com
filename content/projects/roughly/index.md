@@ -12,8 +12,8 @@ figure: figure.svg
 figure_caption: "Three items in a meal, each with its own low-to-high calorie range, add up to the range shown for the meal. The dot is the estimate, and the range reaches further above it than below."
 ---
 
-Roughly is a food notebook for the phone. A meal is typed, spoken or photographed in ordinary words, and the app answers with calories as a low-to-high range, plus protein, carbohydrate and fat. There are no accounts and no server of mine. On a recent iPhone the estimate can run entirely on the device. Otherwise it goes straight from the phone to a language model, with a key the person supplies.
+Roughly is a food notebook. A meal goes in as ordinary words, typed or spoken, or as a photograph. There are no accounts and no server of mine. On a newer iPhone the estimate can run entirely on the device. Otherwise it goes straight from the phone to a language model, with a key you supply.
 
-The estimator is a fixed cascade. A language model splits the description into items and portions. A curated offline food table prices what it can, and the model estimates the rest. Plain code then attaches the calorie range, which widens with uncertainty about the portion and the source. The widths were calibrated against a set of everyday meals.
+The estimator is a fixed cascade. A language model splits the description into items and portions. A curated offline food table covers what it can, and the model estimates the rest. Plain code then attaches the calorie range, which widens with uncertainty about the portion and the source. The widths were calibrated against a set of everyday meals.
 
-The logic is written and measured once in Python, then generated or parity-tested into Swift for the iPhone app and Kotlin for an Android port. The Android port has not yet been run on a phone.
+The logic is written and measured once, in Python. The Swift for the iPhone app and the Kotlin for an Android port are generated from it or tested against it for parity. I haven't yet run the Android port on a phone.

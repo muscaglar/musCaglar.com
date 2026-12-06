@@ -1,7 +1,7 @@
 ---
 title: "Lahmacun"
 date: 2026-09-27
-summary: "Lahmacun, a topped flatbread: as with my içli köfte, the aim is an easy, consistent method."
+summary: "A topped flatbread. As with my içli köfte, perhaps all I can add is an easy, consistent method."
 course: snack
 status: concept
 tags: [Flatbread, Method]
@@ -16,8 +16,6 @@ develop:
 figure: figure.svg
 figure_caption: "A lahmacun cut through and seen edge on, with a part of it enlarged: the dough, and the topping on it."
 ---
-
-Lahmacun is a topped flatbread. As with the içli köfte, I am not sure I have anything new to offer here. The aim is the same: to vet a method that is easy and consistent.
 
 ## Method
 

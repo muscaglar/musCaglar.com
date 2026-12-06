@@ -1,7 +1,7 @@
 ---
 title: "A roast profile for a Kenyan orange co-ferment"
 date: 2026-09-27
-summary: "A Kenyan coffee fermented with orange, roasted 250 g at a time in a small drum roaster. The profile is not settled yet."
+summary: "A Kenyan coffee fermented with orange, roasted 250 g at a time in a small drum roaster."
 course: coffee
 status: developing
 makes: "One batch of 250 g green coffee"
@@ -14,18 +14,18 @@ ingredients:
     items:
       - Gene Cafe CBR-301, on 230 V
 develop:
-  - "The profile I will keep. What is here is the design as it stands, and every number in it is provisional."
+  - "The profile I will keep."
   - "Roast it once as written: a cold start, and 244 °C held until first crack."
-  - "First crack at 250 g. It has not been heard clearly yet."
+  - "First crack at 250 g. I haven't heard it clearly yet."
   - "What it tastes like, as filter and as espresso."
   - "The record of the roast that the profile comes from, to share beside it."
 figure: figure.svg
 figure_caption: "The design as a curve: the temperature of the exhaust air against time. It is held at 244 °C until first crack and cut to 235 °C, and the roast is cooled 1 min 20 s later."
 ---
 
-This is the design as it stands, not yet the profile I will keep. It has not been roasted as written, and every number is provisional until first crack has been heard at this batch size. The coffee is meant to come out light to medium.
+This is the design as it stands, not yet the profile I'll keep. I haven't roasted it as written, and every number is provisional until I've heard first crack at this batch size. I'm aiming for a light to medium roast.
 
-All temperatures are those of the exhaust air at the outlet of the drum. They are not the temperature of the beans.
+All temperatures are those of the exhaust air at the outlet of the drum, not of the beans.
 
 1. Start cold: the display reads below 40 °C.
 2. Set 244 °C, fan 2, drum 2 and the timer to 11:30. Start, and charge the coffee at once.

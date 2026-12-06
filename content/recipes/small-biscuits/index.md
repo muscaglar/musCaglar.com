@@ -1,7 +1,7 @@
 ---
 title: "Five small biscuits"
 date: 2026-09-27
-summary: "Five small biscuits of butter, oil, icing sugar, starch and flour, mixed without a machine and dusted with icing sugar once cool."
+summary: "Butter, oil, icing sugar, starch and flour, mixed without a machine and dusted with icing sugar once cool."
 course: snack
 status: tested
 time: "10 to 15 min in the freezer, 14 min in the oven"
@@ -29,7 +29,3 @@ figure_caption: "The five biscuits from the side. The icing sugar goes on only a
 3. Rest in the freezer for 10 to 15 min.
 4. Bake for 14 min at 150 °C fan.
 5. Once they have cooled, dust the tops with icing sugar.
-
-## Notes
-
-The quantities are for five biscuits.

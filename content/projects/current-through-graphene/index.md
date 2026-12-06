@@ -1,5 +1,5 @@
 ---
-title: "Current through graphene: can we do better than Ohm's law?"
+title: "Current through graphene, and whether Ohm's law is enough"
 date: 2019-09-01
 summary: "Using Bayesian statistics to choose a model for charge flow across defects in graphene, then fitting it to experimental data."
 kind: research
@@ -15,6 +15,6 @@ aliases:
   - /posts_GHK.html
 ---
 
-Bayesian statistics is used to determine a favourable model for the charge flow across defects in graphene. Following this, R is used to perform non-linear regression to fit to experimental data and extract fitting statistics.
+We fitted the chosen model by non-linear regression in R, which also gave the fitting statistics.
 
 ![Left: a cloud of posterior samples for two parameters with contour lines. Right: data points with a fitted straight line and a shaded uncertainty band.](bayes-linear.png "Posterior samples for the two parameters of a linear model, and the resulting fit with its uncertainty band.")

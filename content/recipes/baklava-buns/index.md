@@ -1,7 +1,7 @@
 ---
 title: "Baklava buns"
 date: 2026-09-27
-summary: "A cinnamon bun with swirls of pistachio and filo, topped with kaymak with orange blossom and lemon."
+summary: "A cinnamon bun that takes after baklava: pistachio and filo in the swirls, and kaymak (clotted cream) with orange blossom and lemon on top."
 course: dessert
 status: concept
 tags: [Bun, Pistachio, Filo]
@@ -32,8 +32,6 @@ develop:
 figure: figure.svg
 figure_caption: "The bun from above, before the kaymak goes on. The swirl of pistachio and filo runs between the turns of the dough."
 ---
-
-A cinnamon bun that takes after baklava. The swirls are pistachio and filo. It is topped with kaymak (clotted cream) with orange blossom and lemon.
 
 ## Method
 

@@ -54,7 +54,7 @@ With capture on, it keeps about two and a half seconds of sound around every wak
 
 A speaker-embedding model (sherpa-onnx) turns each turn's voice into a vector and compares it with the profiles it holds. From 0.6 similarity up it names the person; from 0.4 it's a guess; below that, nobody it knows.
 
-Building the profiles is the same loop as the wake word. There is an enrolment command, but you don't need it. The node keeps the embedding of each recent turn (never the audio), and the dashboard shows the last twenty with its guess. Tap a name and that turn's vector joins the person's profile; tap Other for a visitor or the telly. A household can start from labels alone. Label one wrongly, label it again, and it moves cleanly from one profile to the other. So far every guess it has made has been right.
+Building the profiles is the same loop as the wake word. There is an enrolment command, but you don't need it. The node keeps the embedding of each recent turn (never the audio), and the dashboard shows the last twenty with its guess. Tap a name and that turn's vector joins the person's profile; tap Other for a visitor or the telly. Label one wrongly, label it again, and it moves cleanly from one profile to the other. So far every guess it has made has been right.
 
 A voice is a hint, not a key. A recording could fool it, so who is speaking changes how it answers and never what it may do.
 
@@ -66,7 +66,7 @@ Where those lines go in the prompt turned out to matter. At first they came afte
 
 ## Reading the traces
 
-Most of the recent work came from reading what it actually did. Each turn leaves a trace, and I go through them. One example: asked for a device's IP address, it said it couldn't find anything, and a moment later gave the answer. The house server had turned down the first lookup with a sentence of its own, which the node played at once, while the model went on to try a better query. Now a lookup that finds nothing goes back to the model unheard; only a refused action is spoken straight away.
+Most of the later work came from reading what it actually did. Each turn leaves a trace, and I go through them. One example: asked for a device's IP address, it said it couldn't find anything, and a moment later gave the answer. The house server had turned down the first lookup with a sentence of its own, which the node played at once, while the model went on to try a better query. Now a lookup that finds nothing goes back to the model unheard; only a refused action is spoken straight away.
 
 Silences were the other complaint. A web search can take a few seconds, so after one second a soft cue plays, again every four, until the answer is ready.
 
@@ -74,6 +74,6 @@ Saying "that was wrong" keeps the turn. `voice-node feedback export` turns it in
 
 ## Where it stands
 
-An alpha, in daily use. It runs on a Raspberry Pi 5 with a XMOS XVF3800 microphone array, beside haso-mcp, in a room with a television. Because of the television you can't talk over it, and it only listens for a follow-up after it has asked a question.
+An alpha, in daily use. It runs on a Raspberry Pi 5 with an XMOS XVF3800 microphone array, beside haso-mcp, in a room with a television. Because of the television you can't talk over it, and it only listens for a follow-up after it has asked a question.
 
 Some of it is proven only by living with it. Telling our voices apart and the wake word work at home, but the tests in the repository run them against stand-ins, not real voices. The README says which parts are still to be proven.
