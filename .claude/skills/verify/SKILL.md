@@ -47,6 +47,7 @@ node scripts/preview-gate.mjs /tmp/site-check 8789      # http://127.0.0.1:8789,
 |---|---|---|
 | Theme switch | "Theme: Auto" in the header and in the footer, any page | each click moves on: Auto, Light, Dark; both switches show the same word; the choice survives moving to another page; Auto forgets it |
 | Photo viewer | `/photos/sample-album/` | click opens a full-screen viewer; ← → move and wrap around; Esc closes |
+| Album | `/photos/sri-lanka/` | the title, then the photos; under each only its caption, in full; no summary, facts or camera settings |
 | Figures | `/projects/great-crested-newts/` | 5 figures with captions, 1 table, no broken pictures |
 | Feed | `/index.xml` | parses as XML; every `src` and `href` in it is a full address |
 | Sideways photo | an album with a picture whose Exif orientation is 6 | published upright (taller than wide) |

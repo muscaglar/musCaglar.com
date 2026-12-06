@@ -225,15 +225,15 @@ parts: draw it in a frame of 480 by 270, with up to twelve labels.
 
 ## Photographs
 
-An album is a folder in `content/photos/` with an `index.md` and the pictures beside it.
+An album is a folder in `content/photos/` with an `index.md` and the pictures beside it. It holds
+no text: its title, then the pictures, each with its caption if it has one. Words written below the
+front matter stop the build.
 
 ```markdown
 ---
-title: "An album"
-date: 2026-10-01
-summary: "A sentence about it."
+title: "Sri Lanka: November"
+date: 2026-12-06
 cover: picture.jpg             # optional: the first picture is used otherwise
-location: "Somewhere"          # optional
 order: name                    # optional: sort by file name instead of by the time taken
 photos:                        # optional: captions, matched by file name
   - file: picture.jpg
@@ -243,16 +243,22 @@ photos:                        # optional: captions, matched by file name
 ---
 ```
 
-Every picture in the folder appears in the album, oldest first. The camera, lens and exposure are
-read from each file and shown under the picture.
+Every picture in the folder appears in the album, oldest first, by the time it was taken. That time
+and which way up the picture goes are the only things read from the file. With `order: name`, or
+when the files carry no time, the pictures go in the order of their file names.
 
-**Before adding pictures.** Export them as JPEG in the sRGB colour space. Colour profiles are not
-carried over to the published copies, so a picture in a wider colour space would look dull, and
-HEIC files cannot be processed. Full camera resolution is fine.
+Leave the year out of the title: "Sri Lanka: November", not "November 2026" (see
+[Dates and years](#dates-and-years)).
 
-**Privacy.** The original files are never published. Visitors get resized copies, which carry no
-camera or location data. The check that runs on every push fails if an original photograph, or any
-file with such data in it, is about to be published.
+**Before adding pictures.** Export them as JPEG in the sRGB colour space, with location information
+left out. Colour profiles are not carried over to the published copies, so a picture in a wider
+colour space (an iPhone's Display P3, for one) would look dull, and HEIC files cannot be processed.
+Full camera resolution is fine.
+
+**Privacy.** The repository is public, so every picture in it is public too, gate or no gate: take
+the location out before a picture is committed. The site itself publishes only resized copies,
+which carry no camera or location data. The check that runs on every push fails if an original
+photograph, or any file with such data in it, is about to be published.
 
 `content/photos/sample-album/` holds placeholder pictures that show how an album looks. It is a
 draft, so it is never published; delete the folder when it is no longer useful.

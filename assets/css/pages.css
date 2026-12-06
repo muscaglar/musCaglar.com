@@ -194,17 +194,10 @@
 
   & figure { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-1); }
   & img { inline-size: 100%; aspect-ratio: var(--ratio); object-fit: cover; }
+  /* The caption is the only text in an album, so it is shown in full. */
   & figcaption {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr);
     font-size: var(--text-small);
     color: var(--color-ink-2);
-  }
-  & figcaption > * { overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
-  & .photo-camera {
-    font-family: var(--font-mono);
-    font-size: var(--text-label);
-    color: var(--color-ink-3);
   }
 }
 
@@ -360,6 +353,11 @@
   .name, .intro { grid-column: 1; }
   .intro { max-inline-size: 36rem; }
   .strip { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+/* Too narrow for two photographs side by side: each fills its row, the last one too. */
+@container sheet (inline-size < 46rem) {
+  .photo { flex-basis: 100%; }
 }
 
 @container sheet (inline-size < 40rem) {

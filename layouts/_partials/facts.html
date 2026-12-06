@@ -14,12 +14,6 @@
   {{- with partial "date.html" (dict "page" $page "format" (.when | default "month")) }}
   <div><dt>{{ $label }}</dt><dd>{{ . }}</dd></div>
   {{- end }}
-  {{- with $page.Params.location }}
-  <div><dt>Where</dt><dd>{{ . }}</dd></div>
-  {{- end }}
-  {{- with .photos }}
-  <div><dt>Photos</dt><dd>{{ . }}</dd></div>
-  {{- end }}
   {{- with $page.Params.course }}
   <div><dt>Course</dt><dd>{{ . | humanize }}</dd></div>
   {{- end }}

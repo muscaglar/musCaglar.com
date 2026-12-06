@@ -1,29 +1,25 @@
 {{ define "main" }}
+{{- /* An album holds no text: its title, then the pictures, each with its caption if it has one.
+       Words below the front matter stop the build, so that none are left out without notice. */ -}}
+{{- with .Plain | strings.TrimSpace }}
+  {{- errorf "The album %s has text below its front matter. An album holds only its pictures and their captions: put the words in a caption, or take them out." $.File.Path -}}
+{{- end }}
 {{- $photos := partial "album-photos.html" . }}
 <article class="page page--list page--album">
-  {{ partial "page-head.html" (dict "page" . "lede" .Params.summary) }}
-  <aside class="page__aside">
-    {{ partial "facts.html" (dict "page" . "photos" (len $photos)) }}
-  </aside>
+  {{ partial "page-head.html" (dict "page" .) }}
   <div class="page__wide">
     <section class="band band--wide">
       <div class="band__body">
-        {{- with .Content }}
-        <div class="prose">{{ . }}</div>
-        {{- end }}
         <ul class="photos" data-lightbox>
           {{- range $i, $photo := $photos }}
           {{- $full := partial "full-size.html" (dict "img" .img) }}
           <li class="photo" id="{{ .name | anchorize }}" style="--ratio: {{ div (float $full.width) (float $full.height) | printf "%.4f" }}">
             <figure>
               <a class="photo-link" href="{{ $full.url }}" data-lightbox-item data-width="{{ $full.width }}" data-height="{{ $full.height }}">
-                {{- partial "picture.html" (dict "img" .img "alt" .alt "sizes" "(min-width: 62rem) 33vw, (min-width: 40rem) 50vw, 100vw" "widths" (slice 480 800 1200 1600) "eager" (lt $i 3)) -}}
+                {{- partial "picture.html" (dict "img" .img "alt" .alt "sizes" "(min-width: 62rem) 33vw, (min-width: 52rem) 50vw, 100vw" "widths" (slice 480 800 1200 1600) "eager" (lt $i 3)) -}}
               </a>
-              {{- if or .caption .camera }}
-              <figcaption>
-                {{- with .caption }}<span class="photo-caption">{{ . | markdownify }}</span>{{ end }}
-                {{- with .camera }}<span class="photo-camera">{{ . }}</span>{{ end }}
-              </figcaption>
+              {{- with .caption }}
+              <figcaption>{{ . | markdownify }}</figcaption>
               {{- end }}
             </figure>
           </li>

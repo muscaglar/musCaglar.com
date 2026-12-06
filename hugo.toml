@@ -149,8 +149,9 @@ titleCaseStyle = "none"
     quality = 82
   [imaging.meta]
     sources = ["exif"]
-    # Only camera settings are read from photographs. Location data is never read or published.
-    fields = ["Make", "Model", "LensModel", "FocalLength", "FocalLengthIn35mmFormat", "FNumber", "ExposureTime", "ISO*", "PhotographicSensitivity", "DateTimeOriginal", "Orientation"]
+    # Only two things are read from a photograph: when it was taken, for the order of its album,
+    # and which way up it goes. Camera settings and location data are never read or published.
+    fields = ["DateTimeOriginal", "Orientation"]
 
 [minify]
   minifyOutput = true
