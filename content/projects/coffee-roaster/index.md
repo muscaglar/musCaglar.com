@@ -1,7 +1,7 @@
 ---
 title: "Kahve, a roasting workstation for a small coffee roaster"
 date: 2026-09-20
-summary: "Local-first software that logs and adjusts a small drum coffee roaster over Bluetooth, with a live browser cockpit and a simulator."
+summary: "Local-first software that logs and adjusts a small drum coffee roaster over Bluetooth, with a live view in the browser and a simulator."
 kind: software
 tags: [Python, TypeScript, Bluetooth, Coffee roasting]
 status: ongoing
@@ -17,4 +17,4 @@ Kahve records every roast and shows a live view in the browser: exhaust-air temp
 
 It can also adjust the setpoint, time, fan and drum, and step through a profile's schedule. By design, heat only starts with a button press at the machine.
 
-The backend is Python and the cockpit is React. It was built against a simulator first, so the tests never touch hardware. It is at version 0.6.0 and has driven a few real roasts; I'm still testing remote control.
+The backend is Python and the front end is React. It was built against a simulator first, so the tests never touch hardware. It is at version 0.6.0 and has driven a few real roasts; I'm still testing remote control.

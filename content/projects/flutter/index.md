@@ -1,5 +1,5 @@
 ---
-title: "Flutter, a slow light to breathe with"
+title: "Flutter, a breathing light for bedtime"
 date: 2026-09-23
 summary: "An iPhone app whose torch or screen swells and fades like a slow breath, easing from eleven breaths a minute to six."
 kind: software
@@ -18,7 +18,7 @@ aliases:
   - /posts_snugBug.html
 ---
 
-Flutter is for bedtime. The light is the phone's own: the torch on the ceiling when the phone lies face down, or the screen when it lies face up. The app is written in Swift and shares only its name with the Flutter framework.
+The light is the phone's own: the torch on the ceiling when the phone lies face down, or the screen when it lies face up. The app is written in Swift and shares only its name with the Flutter framework.
 
 The pace holds once it reaches six breaths a minute. Over the last ninety seconds the top of each breath sinks to dark. A session begins when the phone is laid down and still, and ends when it is picked up. Brightness is worked out from the time elapsed, so a late tick cannot make it drift.
 

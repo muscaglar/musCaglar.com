@@ -90,4 +90,4 @@ To be written.
 
 Somewhat inspired by Michael Cordúa. All three toppings are optional.
 
-Ideas for next time: malt powder alongside the cinnamon, for a more comforting version. Or a mint or herbal version with an alcoholic sabayon, limoncello for one, which could give tiramisu a run for its money.
+Ideas for next time: malt powder alongside the cinnamon, for a more comforting version. Or a mint or herbal version with an alcoholic sabayon, limoncello for one.
