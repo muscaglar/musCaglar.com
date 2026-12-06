@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="sketch" viewBox="0 0 240 180" role="img" aria-label="A glass dish in section with the cake in it, and cold syrup poured over the hot cake from above.">
+  <style>
+    .sketch { fill: none; stroke-linecap: round; stroke-linejoin: round; color: var(--color-ink-2, #262c3a); font-family: var(--font-mono, "IBM Plex Mono", ui-monospace, Menlo, monospace); }
+    .sketch text { fill: var(--color-ink-3, #6b7180); stroke: none; font-size: 9px; letter-spacing: 0.04em; }
+    .sk-ink { stroke: currentColor; stroke-width: 1.25; }
+    .sk-line { stroke: var(--color-ink-3, #6b7180); stroke-width: 1; }
+    .sk-dash { stroke: var(--color-ink-3, #6b7180); stroke-width: 1; stroke-dasharray: 2 3; }
+    .sk-accent { stroke: var(--color-accent, #b71c1c); stroke-width: 1.25; }
+    .sk-dot { fill: currentColor; stroke: none; }
+    .sk-accent-dot { fill: var(--color-accent, #b71c1c); stroke: none; }
+    .sk-hole { fill: var(--color-paper, #fbfaf7); stroke: currentColor; stroke-width: 1.25; }
+    @media (prefers-color-scheme: dark) {
+      .sketch { color: var(--color-ink-2, #d9dce3); }
+      .sketch text { fill: var(--color-ink-3, #9aa0ad); }
+      .sk-line, .sk-dash { stroke: var(--color-ink-3, #9aa0ad); }
+      .sk-accent { stroke: var(--color-accent, #ef6a5e); }
+      .sk-accent-dot { fill: var(--color-accent, #ef6a5e); }
+      .sk-hole { fill: var(--color-paper, #14161b); }
+    }
+  </style>
+  <!-- the dish, in section -->
+  <path class="sk-ink" d="M28 86H32L40 128H144L152 86H156"/>
+  <!-- the top of the cake -->
+  <path class="sk-ink" d="M34.5 98Q92 92 149.5 98"/>
+  <!-- the syrup, poured on cold -->
+  <path class="sk-accent" d="M60 50V84M56.5 80.5L60 84L63.5 80.5M92 50V84M88.5 80.5L92 84L95.5 80.5M124 50V84M120.5 80.5L124 84L127.5 80.5"/>
+  <!-- leader -->
+  <path class="sk-line" d="M140 112H170"/>
+  <text x="92" y="42" text-anchor="middle">cold syrup</text>
+  <text x="174" y="115">hot cake</text>
+  <text x="92" y="150" text-anchor="middle">glass dish</text>
+</svg>

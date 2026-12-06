@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="sketch" viewBox="0 0 240 180" role="img" aria-label="A frozen ball of dough on a tray, and the thick cookie it bakes into, in section, still soft in the centre.">
+  <style>
+    .sketch { fill: none; stroke-linecap: round; stroke-linejoin: round; color: var(--color-ink-2, #262c3a); font-family: var(--font-mono, "IBM Plex Mono", ui-monospace, Menlo, monospace); }
+    .sketch text { fill: var(--color-ink-3, #6b7180); stroke: none; font-size: 9px; letter-spacing: 0.04em; }
+    .sk-ink { stroke: currentColor; stroke-width: 1.25; }
+    .sk-line { stroke: var(--color-ink-3, #6b7180); stroke-width: 1; }
+    .sk-dash { stroke: var(--color-ink-3, #6b7180); stroke-width: 1; stroke-dasharray: 2 3; }
+    .sk-accent { stroke: var(--color-accent, #b71c1c); stroke-width: 1.25; }
+    .sk-dot { fill: currentColor; stroke: none; }
+    .sk-accent-dot { fill: var(--color-accent, #b71c1c); stroke: none; }
+    .sk-hole { fill: var(--color-paper, #fbfaf7); stroke: currentColor; stroke-width: 1.25; }
+    @media (prefers-color-scheme: dark) {
+      .sketch { color: var(--color-ink-2, #d9dce3); }
+      .sketch text { fill: var(--color-ink-3, #9aa0ad); }
+      .sk-line, .sk-dash { stroke: var(--color-ink-3, #9aa0ad); }
+      .sk-accent { stroke: var(--color-accent, #ef6a5e); }
+      .sk-accent-dot { fill: var(--color-accent, #ef6a5e); }
+      .sk-hole { fill: var(--color-paper, #14161b); }
+    }
+  </style>
+  <!-- the tray -->
+  <path class="sk-line" d="M16 118H224"/>
+  <!-- a ball of dough, frozen, not flattened -->
+  <circle class="sk-ink" cx="58" cy="98" r="20"/>
+  <!-- baked from frozen -->
+  <path class="sk-line" d="M88 98H120M116.5 94.5L120 98L116.5 101.5"/>
+  <!-- the cookie, in section -->
+  <path class="sk-ink" d="M136 118C136 103 150 94 172 94C194 94 208 103 208 118"/>
+  <!-- the centre, still underdone -->
+  <path class="sk-accent" d="M156 110C156 105 163 102.5 172 102.5C181 102.5 188 105 188 110C188 113.5 181 115 172 115C163 115 156 113.5 156 110Z"/>
+  <!-- leader -->
+  <path class="sk-line" d="M172 101V76"/>
+  <text x="172" y="70" text-anchor="middle">soft centre</text>
+  <text x="58" y="140" text-anchor="middle">frozen ball</text>
+</svg>
