@@ -37,6 +37,8 @@ titleCaseStyle = "none"
   homeRecipes = 3
   homeUpdates = 5
   homePhotos = 6
+  # Picture formats to publish, best first. Browsers take the first one they understand.
+  imageFormats = ["avif", "webp"]
   # The sections whose new pages appear in the stream of updates and in the feed,
   # and the word each kind is labelled with.
   [params.kinds]
@@ -44,8 +46,6 @@ titleCaseStyle = "none"
     projects = "Project"
     recipes = "Recipe"
     photos = "Photos"
-  # Picture formats to publish, best first. Browsers take the first one they understand.
-  imageFormats = ["avif", "webp"]
 
   [[params.links]]
     name = "GitHub"

@@ -113,7 +113,7 @@
       {{- range . }}
       <li>
         <a href="{{ .album.RelPermalink }}#{{ .name | anchorize }}">
-          {{- partial "picture.html" (dict "img" .img "alt" .alt "sizes" "(min-width: 62rem) 9rem, 30vw" "widths" (slice 320 480 800) "crop" "4x5") -}}
+          {{- partial "picture.html" (dict "img" .img "alt" .alt "sizes" "(min-width: 62rem) 9rem, 30vw" "widths" (slice 320 480 800) "crop" "4x5" "anchor" .anchor) -}}
         </a>
       </li>
       {{- end }}

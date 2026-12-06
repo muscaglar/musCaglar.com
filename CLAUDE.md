@@ -46,7 +46,9 @@ A draft is a different thing: `draft: true` keeps a page off both sites.
   `includeSubDomains` to `Strict-Transport-Security`.
 - A header changed in `static/_headers` must be changed in `worker/gate.js` too; the check stops the
   build when they differ.
-- No years on the pages, in the text or in the names of folders (`showYears = false`).
+- No years on the pages, in the text or in the names of folders (`showYears = false`). The one
+  exception is the title of an album, which says when the photographs were taken: "Sri Lanka:
+  November 2026". Its folder is still `sri-lanka`.
 - Hugo is pinned in `scripts/build.sh`. Warnings and deprecation notices stop the build on purpose.
 - Write as the README does: plain words, short sentences, British spelling. A commit subject is a
   plain sentence with no prefix, such as "Put the projects and the recipes on the site".

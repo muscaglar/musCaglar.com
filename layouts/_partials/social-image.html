@@ -5,7 +5,8 @@
 {{- $out := false -}}
 {{- with $source -}}
   {{- if and (eq .ResourceType "image") (ne .MediaType.SubType "svg") (ne .MediaType.SubType "gif") -}}
-    {{- $out = (partial "image-base.html" .).Fill "1200x630 jpeg q82 center" -}}
+    {{- $anchor := (partial "photo-anchor.html" (dict "page" $ "img" .)) | default "center" -}}
+    {{- $out = (partial "image-base.html" .).Fill (printf "1200x630 jpeg q82 %s" $anchor) -}}
   {{- end -}}
 {{- end -}}
 {{- return $out -}}

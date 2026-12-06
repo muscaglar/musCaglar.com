@@ -1,6 +1,13 @@
 {{- /* The short text used in search results and link previews. */ -}}
 {{- $text := .Description -}}
 {{- if not $text }}{{ with .Params.summary }}{{ $text = . }}{{ end }}{{ end -}}
+{{- /* An album has no text of its own: its captions describe it, or the number of its pictures. */ -}}
+{{- if and (not $text) .IsPage (eq .Section "photos") -}}
+  {{- $photos := partial "album-photos.html" . -}}
+  {{- $captions := slice -}}
+  {{- range $photos }}{{ with .caption }}{{ $captions = $captions | append (. | markdownify | plainify) }}{{ end }}{{ end -}}
+  {{- $text = delimit $captions " · " | default (partial "count.html" (dict "n" (len $photos) "one" "photo" "many" "photos")) -}}
+{{- end -}}
 {{- if and (not $text) .IsPage }}{{ $text = .Summary | plainify }}{{ end -}}
 {{- if not $text }}{{ $text = site.Params.description }}{{ end -}}
 {{- return ($text | plainify | htmlUnescape | chomp | truncate 200) -}}

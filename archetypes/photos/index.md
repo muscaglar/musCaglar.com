@@ -1,6 +1,6 @@
 ---
 # An album holds no text: its title, then the pictures, each with its caption if it has one.
-# Leave the year out of the title: "Sri Lanka: November", not "November 2026".
+# The title says where and when, with the year: "Sri Lanka: November 2026".
 title: "{{ replace .File.ContentBaseName "-" " " | humanize }}"
 date: {{ .Date }}
 # cover: picture.jpg             # optional: the first picture is used when this is left out
@@ -8,5 +8,6 @@ date: {{ .Date }}
 # photos:                        # optional: captions, matched by file name
 #   - file: picture.jpg
 #     caption: ""
+#     anchor: center             # optional: the part a cropped copy keeps (see README.md)
 draft: true
 ---

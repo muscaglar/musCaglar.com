@@ -194,6 +194,9 @@ One thing to keep in mind when writing: a sentence such as "I built this in 2019
 back. So do the names of folders, which become part of the address: `smart-home`, not
 `smart-home-2017`.
 
+The one exception is the title of an album, which says when the photographs were taken: "Sri
+Lanka: November 2026". Its folder is still named after the place alone, `sri-lanka`.
+
 ### Pictures in a page
 
 Put the picture in the same folder as the page, then:
@@ -231,13 +234,14 @@ front matter stop the build.
 
 ```markdown
 ---
-title: "Sri Lanka: November"
+title: "Sri Lanka: November 2026"
 date: 2026-12-06
 cover: picture.jpg             # optional: the first picture is used otherwise
 order: name                    # optional: sort by file name instead of by the time taken
 photos:                        # optional: captions, matched by file name
   - file: picture.jpg
     caption: "A caption"
+    anchor: left               # optional: the part a cropped copy keeps (see below)
   - file: another.jpg
     hide: true                 # keep the file but leave it out of the album
 ---
@@ -247,8 +251,17 @@ Every picture in the folder appears in the album, oldest first, by the time it w
 and which way up the picture goes are the only things read from the file. With `order: name`, or
 when the files carry no time, the pictures go in the order of their file names.
 
-Leave the year out of the title: "Sri Lanka: November", not "November 2026" (see
-[Dates and years](#dates-and-years)).
+The title says where and when, with the year: "Sri Lanka: November 2026". It is the one place a
+year is written on the site (see [Dates and years](#dates-and-years)).
+
+**Crops.** The home page shows the newest photographs cut to a portrait shape, and an album's cover
+is cut to a landscape one, in the list of albums and in link previews. Hugo keeps the part of a
+picture it finds most interesting, which is not always the subject. When a crop loses it, give the
+picture an `anchor`: `left`, `right`, `top`, `bottom`, `center`, or a corner such as `topleft`. A
+word Hugo does not know stops the build.
+
+**Search results, link previews and the feed.** An album has no text, so its captions, in order,
+are its description. Its entry in the feed holds the pictures and their captions.
 
 **Before adding pictures.** Export them as JPEG in the sRGB colour space, with location information
 left out. Colour profiles are not carried over to the published copies, so a picture in a wider

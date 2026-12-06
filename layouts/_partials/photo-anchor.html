@@ -1,0 +1,16 @@
+{{- /*
+  Returns which part of a picture to keep when it is cropped: the `anchor` that the picture's entry in
+  the page's `photos` list gives (see "Photographs" in README.md), or "" when it gives none.
+  Pass (dict "page" . "img" $picture). A word Hugo does not know stops the build.
+*/ -}}
+{{- $page := .page -}}
+{{- $name := lower (path.Base .img.Name) -}}
+{{- $anchor := "" -}}
+{{- range $page.Params.photos -}}
+  {{- if and .file .anchor (eq (lower .file) $name) }}{{ $anchor = lower .anchor }}{{ end -}}
+{{- end -}}
+{{- $known := slice "smart" "center" "top" "bottom" "left" "right" "topleft" "topright" "bottomleft" "bottomright" -}}
+{{- if and $anchor (not (in $known $anchor)) -}}
+  {{- errorf "%s: the anchor %q of %s is not one of %s." $page.Path $anchor $name (delimit $known ", ") -}}
+{{- end -}}
+{{- return $anchor -}}
