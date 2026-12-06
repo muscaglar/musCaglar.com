@@ -48,8 +48,9 @@ node scripts/preview-gate.mjs /tmp/site-check 8789      # http://127.0.0.1:8789,
 | Theme switch | "Theme: Auto" in the header and in the footer, any page | each click moves on: Auto, Light, Dark; both switches show the same word; the choice survives moving to another page; Auto forgets it |
 | Photo viewer | `/photos/sample-album/` | click opens a full-screen viewer; ← → move and wrap around; Esc closes |
 | Album | `/photos/sri-lanka/` | the title, then the photos; under each only its caption, in full; no summary, facts or camera settings |
+| Home strip | `/`, signed in | the newest photos cut to a portrait shape; each keeps its subject (an `anchor` moves a crop that loses it) |
 | Figures | `/projects/great-crested-newts/` | 5 figures with captions, 1 table, no broken pictures |
-| Feed | `/index.xml` | parses as XML; every `src` and `href` in it is a full address |
+| Feed | `/index.xml` | parses as XML; every `src` and `href` in it is a full address; an album's entry holds its photos and their captions |
 | Sideways photo | an album with a picture whose Exif orientation is 6 | published upright (taller than wide) |
 | Recipe | `/recipes/sample-flatbreads/` | time, quantity, ingredients beside the method, notes below |
 | Updates | `/updates/` | notes in full; projects, recipes and albums as a line each, all labelled with their kind |
@@ -59,7 +60,7 @@ node scripts/preview-gate.mjs /tmp/site-check 8789      # http://127.0.0.1:8789,
 | Without JavaScript | album page | text readable, theme switches absent, a photo link opens the picture itself |
 | Sections | `/`, `/projects/`, `/cv/` | a rule with a red mark opens each; number and title in the first column, content in the other three; one column below 62rem |
 | Drawings | `/`, `/projects/`, a project with `figure:` | inline SVG in the page, coloured by the theme; one red element; "Fig. n" counts up through a page |
-| Years | every page, with `showYears = false` (the default) | no year in any visible text; notes show day and month; projects, recipes, albums and the CV show no date; "©" has no year |
+| Years | every page, with `showYears = false` (the default) | no year in any visible text but an album's title; notes show day and month; projects, recipes, albums and the CV show no date; "©" has no year |
 | Proof sheet | `/figures/` (drafts only) | every drawing at three sizes, on light and on dark paper |
 | Phone | `/` at 390 wide | the drawings are one row that swipes sideways; the page itself never scrolls sideways |
 | Gate, closed | `/`, `/cv/`, then `/projects/` without signing in | landing page with the menu Home and CV only; `/projects/` leads to `/enter/`; no title of a private page anywhere in the HTML |

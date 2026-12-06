@@ -7,6 +7,9 @@
     class    class for the <img>
     eager    true for a picture at the very top of a page
     crop     optional shape to crop to, as "WIDTHxHEIGHT", e.g. "3x2"
+    anchor   which part of the picture a crop keeps: top, bottom, left, right, center, topleft,
+             topright, bottomleft, bottomright, or smart (the part Hugo finds most interesting, and
+             what a crop keeps when no anchor is given)
     absolute true to write full addresses (for the feed)
   Pictures are resized and converted to the formats listed in params.imageFormats.
   Animated GIFs and SVGs are passed through untouched.
@@ -36,6 +39,7 @@
     {{- $ratio = div (float (index $parts 1)) (float (index $parts 0)) -}}
   {{- end -}}
   {{- $crop := .crop -}}
+  {{- $anchor := .anchor | default "" -}}
 <picture>
   {{- range $i, $format := $formats }}
     {{- $set := slice -}}
@@ -43,7 +47,9 @@
     {{- range $use }}
       {{- $out := false -}}
       {{- if $crop }}
-        {{- $out = $base.Fill (printf "%dx%d %s %s" . (int (math.Round (mul (float .) $ratio))) $format $hint) -}}
+        {{- $spec := printf "%dx%d %s %s" . (int (math.Round (mul (float .) $ratio))) $format $hint -}}
+        {{- with $anchor }}{{ $spec = printf "%s %s" $spec . }}{{ end -}}
+        {{- $out = $base.Fill $spec -}}
       {{- else }}
         {{- $out = $base.Resize (printf "%dx %s %s" . $format $hint) -}}
       {{- end }}

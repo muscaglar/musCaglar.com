@@ -1,6 +1,6 @@
 {{- /*
   Returns the pictures of an album (a folder of pictures with an index.md), in order, as a list of
-    img, name, caption, alt, date
+    img, name, caption, alt, date, anchor (where a crop of it is taken from; "" for the default)
   Order: `order: name` in the album's front matter sorts by file name; the default is by the time
   the picture was taken, oldest first (falling back to the file name).
   Captions come from the `photos` list in the front matter, matched by file name.
@@ -31,6 +31,7 @@
         "caption" ($note.caption | default "")
         "alt" ($note.alt | default $note.caption | default "")
         "date" $date
+        "anchor" (partial "photo-anchor.html" (dict "page" $page "img" $img))
         "sort" $sortKey
     ) -}}
   {{- end -}}
