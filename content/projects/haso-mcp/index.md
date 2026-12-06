@@ -8,6 +8,8 @@ status: ongoing
 links:
   - name: Code on GitHub
     url: https://github.com/muscaglar/haso-mcp
+  - name: Security model
+    url: https://github.com/muscaglar/haso-mcp/blob/main/docs/SECURITY-MODEL.md
 featured: true
 figure: figure.svg
 figure_caption: "The three tiers. What is small and easy to undo needs the key alone, what is wider needs a witness at a button, and what lies outside the wall is never done."
@@ -29,10 +31,26 @@ A dry run decides a request in full and then stops. Yesterday's conversations ca
 
 Every decision is written to an audit log before anything runs. If the log cannot be written, nothing runs.
 
+## Try it without a house
+
+The server comes with a made-up house, Elm Cottage, held in memory. One command starts the real server in front of it and walks through the rules in a few seconds:
+
+```sh
+uv run haso-mcp-demo tour
+```
+
+The kitchen speaker turns on its own lights. It asks to open the blind in the lounge and is told to wait for a button, which the tour then presses. It asks for the front door lock and is refused. A conversation that has read a web page is refused too. And the lounge speaker, asking for a kitchen light it cannot reach, gets the same answer, word for word, as for a light that does not exist. `uv run haso-mcp-demo serve` keeps the house running for an assistant of your own.
+
+## Who it is built against
+
+A [security model](https://github.com/muscaglar/haso-mcp/blob/main/docs/SECURITY-MODEL.md) on one page says whom the server defends against, and what it does not protect. A key that was copied can do only what its own room allows, and cannot learn what lies beyond it. A conversation that has read outside text cannot act. Nothing a client says about itself can lower what a request needs.
+
 ## Local, by design
 
 The server listens on the machine it runs on and nowhere else. There is no remote access, no cloud relay and no companion app, and none is planned: to control a house through it you have to be in the room.
 
 ## Where it stands
 
-An alpha. Its tests run the whole server in memory against a made-up house. Against a real one it has switched a light on and off, and answered a sentence about another room with silence. The rest is still to be proven.
+An alpha, now in daily use. It runs on a Raspberry Pi 5 beside [voice-node](../voice-node/), which talks to it in spoken turns. Its tests run the whole server in memory against the made-up house, and a second harness runs it against the real voice assistant in one process, with deliberate breakages that must be caught.
+
+Some of it has only met those tests. Nobody has pressed a real confirm button yet, and nobody outside the project has reviewed the code for security. The README lists what is still to be proven.
