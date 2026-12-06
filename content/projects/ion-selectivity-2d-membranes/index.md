@@ -1,7 +1,7 @@
 ---
 title: "Ion selectivity of two-dimensional membranes"
 date: 2020-02-11
-summary: "MATLAB analysis for measuring which ions pass through graphene and boron nitride membranes, from current–voltage curves."
+summary: "Measuring which ions pass through graphene and boron nitride membranes, from current–voltage curves."
 kind: research
 tags: [MATLAB, Physics, Ion transport]
 status: finished
@@ -16,4 +16,4 @@ This is the analysis code behind the ion transport part of my PhD. A membrane on
 
 The code takes each measured curve, finds the voltage at zero current, and fits that offset against the logarithm of the concentration on one side. The offset can also be given as a fraction of the ideal value from the Nernst equation. Further scripts repeat this for salts with doubly, triply and quadruply charged ions, and against the pH of the solutions. Experiments are looked up in a database.
 
-It is written in MATLAB and builds on an older code base. The work is finished. Most of it was moved to Python at the end, and this is the working record.
+It is written in MATLAB and builds on an older code base. Most of it was moved to Python at the end, and this is the working record.

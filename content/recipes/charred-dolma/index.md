@@ -27,7 +27,7 @@ figure: figure.svg
 figure_caption: "One roll on its side, with the near end cut off. The charred outside is in red; the cut shows the filling."
 ---
 
-Dolma, or sarma: the first word means stuffed, the second rolled. The outside is charred or grilled. The filling is mint, oregano, caramelised onion, raisins, rice and tomato. The raisins are hydrated, in what I have not yet decided.
+Dolma means stuffed; sarma means rolled.
 
 ## Method
 

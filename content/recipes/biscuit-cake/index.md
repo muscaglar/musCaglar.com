@@ -1,7 +1,7 @@
 ---
 title: "Biscuit cake"
 date: 2026-09-27
-summary: "Biscuits in layers with a hot thickened sauce or custard between them, perhaps a custard of mountain tea, served cold."
+summary: "Biscuits layered with a hot thickened sauce or custard, perhaps a mountain tea custard, and served cold."
 course: dessert
 status: concept
 tags: [Biscuit, Custard]
@@ -21,8 +21,6 @@ develop:
 figure: figure.svg
 figure_caption: "A slice seen from the side: biscuits in layers, with the custard, in red, between them. The custard is hot when it goes in; the cake is served cold."
 ---
-
-Biscuits in layers, with a hot thickened sauce or custard in between. It is served cold. The custard might be a mountain tea custard.
 
 ## Method
 

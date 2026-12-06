@@ -14,10 +14,4 @@ aliases:
   - /posts_phdWorkflow_2.html
 ---
 
-## Data capture and storage
-
-Managing large amounts of data generated from experiments is a critical part of my workflow. Knowing where this data is stored, and storing the analysis values, saves much hassle and time.
-
-## Data visualisation
-
-Fetching data from a database, analysing it and storing values in the cloud is achieved mostly using Java, Matlab and Python.
+Experiments produced large amounts of data, and managing it was central to my workflow. Knowing where it was stored, and storing the values from the analysis too, saved a lot of hassle and time. I fetched the data from a database, analysed it and stored the values in the cloud, mostly using Java, MATLAB and Python.

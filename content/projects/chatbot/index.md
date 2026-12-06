@@ -15,8 +15,8 @@ aliases:
   - /posts_chatBot.html
 ---
 
-A folder of exercises, made while finding my way round natural language processing and neural networks. Much of it follows published tutorials, with my own notes added along the way.
+A folder of exercises I made while finding my way round natural language processing and neural networks. Much of it follows published tutorials, with my own notes added along the way.
 
 The C++ part holds two small programs. One is a single-layer perceptron class that learns AND and OR. The other, adapted from a published example, is a network with one input, five sigmoid units and one output, trained by gradient descent on twenty samples of a sine wave.
 
-The Python notebooks cover more ground: tokenising, stemming and tagging text with NLTK, a sentiment classifier in which five models vote, first steps in PyTorch on digits, photographs and news articles, and the data preparation for a sequence-to-sequence chatbot built from pairs of public forum comments and replies. The chatbot stops there. The training files are written but no model is trained in the notebook.
+The Python notebooks cover more ground: tokenising, stemming and tagging text with NLTK; a sentiment classifier in which five models vote; first steps in PyTorch on digits, photographs and news articles; and the data preparation for a sequence-to-sequence chatbot, using pairs of public forum comments and replies. The chatbot stops there: the training files are written, but no model is trained in the notebook.

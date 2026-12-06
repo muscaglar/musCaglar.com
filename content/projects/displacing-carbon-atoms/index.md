@@ -15,7 +15,7 @@ aliases:
   - /posts_LV_Breakdown.html
 ---
 
-Perforating graphene has many applications, ranging from ionic transport to single-molecule sensing. In particular, we are interested in displacing a sufficient number of carbon atoms from graphene to create pores of 5 nm and above, allowing the passage of DNA through such pores to be sensed.
+Pores in graphene have many uses, from ionic transport to single-molecule sensing. We wanted pores of 5 nm and above, so that DNA passing through them could be sensed.
 
 ![Animation of a graphene membrane stretched across the tip of a capillary while a voltage is applied.](electroporation.gif "A voltage applied across the membrane displaces carbon atoms and opens a pore.")
 

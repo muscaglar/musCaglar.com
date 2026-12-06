@@ -1,7 +1,7 @@
 ---
 title: "Dolma rice with no dolma"
 date: 2026-09-27
-summary: "The rice of a dolma without the dolma: short-grain rice with vermicelli, mint, hydrated cranberries, stock and feta."
+summary: "Short-grain rice with vermicelli, mint, hydrated cranberries, stock and feta."
 course: side
 status: tested
 tags: [Rice, Dolma, Feta]
@@ -15,7 +15,7 @@ ingredients:
   - Stock
   - Feta
 develop:
-  - "The method. My notes are a list of seven lines and nothing else."
+  - "The method."
   - "Whether the order of the list is the order of cooking."
   - "How much of everything."
   - "How many it serves."
@@ -29,7 +29,7 @@ figure: figure.svg
 figure_caption: "The rice spread out in a dish, with the cranberries in red. The dashed outline stands for the dolma that is not there."
 ---
 
-The method is still to be written. My notes are this list, in the order I wrote it, and nothing else.
+I haven't written the method yet. All I have is this list, in the order I wrote it.
 
 1. Short-grain rice.
 2. Sunflower oil, vermicelli.
@@ -41,4 +41,4 @@ The method is still to be written. My notes are this list, in the order I wrote 
 
 ## Notes
 
-Dolma are stuffed vine leaves or vegetables. Here there is no dolma, only the rice.
+Dolma are stuffed vine leaves or vegetables.

@@ -1,7 +1,7 @@
 ---
 title: "Cypriot potato köfte"
 date: 2026-09-27
-summary: "Cypriot-style potato köfte, to be written up as a formal recipe, in a fried and a grilled variant."
+summary: "Cypriot-style potato köfte, in a fried and a grilled variant. I want a formal recipe for them."
 course: snack
 status: concept
 tags: [Potato, Köfte, Fried, Grilled]
@@ -18,8 +18,6 @@ develop:
 figure: figure.svg
 figure_caption: "One köfte drawn across a centre line. To the left it lies in a frying pan, to the right on the bars of a grill."
 ---
-
-Köfte made with potato, in the Cypriot style. I want a formal recipe for them. There will be two variants, one fried and one grilled.
 
 ## Method
 

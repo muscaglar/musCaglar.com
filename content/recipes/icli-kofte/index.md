@@ -1,7 +1,7 @@
 ---
 title: "İçli köfte"
 date: 2026-09-27
-summary: "İçli köfte, köfte with a filling: perhaps nothing new from me, other than an easy, consistent method."
+summary: "Köfte with a filling. Perhaps all I can add is an easy, consistent method."
 course: snack
 status: concept
 tags: [Köfte, Method]
@@ -16,8 +16,6 @@ develop:
 figure: figure.svg
 figure_caption: "An içli köfte with a quarter cut away: the shell, and the filling that gives it its name."
 ---
-
-İçli köfte are köfte with a filling inside. I am not sure I have anything new to offer here. What I can do is vet a method that is easy and consistent.
 
 ## Method
 

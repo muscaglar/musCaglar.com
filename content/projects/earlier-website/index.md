@@ -1,7 +1,7 @@
 ---
 title: "An earlier version of this website"
 date: 2019-06-01
-summary: "What I learnt making an earlier version of this website, and why I'm scared and scarred by all things IE and 'Javascript is disabled'."
+summary: "What I learnt making it, and what Internet Explorer and browsers with JavaScript switched off did to it."
 kind: tinkering
 tags: [HTML, CSS, JavaScript]
 links:
@@ -13,7 +13,5 @@ aliases:
   - /posts_webSite
   - /posts_webSite.html
 ---
-
-Notes on building an earlier version of this website, and on what Internet Explorer and browsers with JavaScript switched off did to it.
 
 To be written.

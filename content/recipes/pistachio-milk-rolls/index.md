@@ -1,12 +1,12 @@
 ---
 title: "Pistachio and milk syrup rolls"
 date: 2026-09-27
-summary: "Rectangular sheets of cornstarch, softened with milk syrup and rolled with ground pistachios."
+summary: "Rectangular sheets of cornflour, softened with milk syrup and rolled with ground pistachios."
 course: dessert
 status: concept
 tags: [Pistachio, Milk]
 ingredients:
-  - Rectangular cornstarch sheets
+  - Rectangular cornflour sheets
   - Milk syrup
   - Ground pistachios
 develop:
@@ -22,8 +22,6 @@ develop:
 figure: figure.svg
 figure_caption: "A softened sheet seen from its end, being rolled with ground pistachios. Here they are inside the roll; that is still to be decided."
 ---
-
-Rectangular sheets of cornstarch are softened with milk syrup. They are then rolled with ground pistachios.
 
 ## Method
 
